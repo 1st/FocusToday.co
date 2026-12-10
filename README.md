@@ -12,7 +12,7 @@ and lets AI assistants like Claude or Codex work with your tasks over MCP.
 </p>
 
 <p align="center">
-  <a href="https://focustoday.co"><b>Try FocusToday free</b></a> ·
+  <a href="https://focustoday.co"><b>Try FocusToday for free</b></a> ·
   <a href="https://focustoday.co/changelog">What's new</a> ·
   <a href="https://focustoday.co/blog">Blog</a>
 </p>
