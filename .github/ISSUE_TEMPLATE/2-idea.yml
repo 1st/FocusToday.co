@@ -1,0 +1,46 @@
+name: 💡 Idea or feature request
+description: Suggest something new, or a way to make FocusToday better.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We love ideas! Please [search existing issues](https://github.com/1st/FocusToday.co/issues) first. If someone already suggested it, a 👍 on that issue counts as a vote.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do, or what gets in your way?
+      description: Describe the situation or the need. The "why" matters more to us than the exact solution.
+      placeholder: I plan my week on Sunday evening, and I'd like to see how much I've already put on each day.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How do you imagine it working?
+      description: Optional. Sketches, screenshots or examples from other apps are welcome.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app is it about?
+      multiple: true
+      options:
+        - Today / Focus
+        - Plan
+        - Completed / Reflect
+        - Tasks and the task editor
+        - Workspaces, projects and tags
+        - Focus timer
+        - Settings and account
+        - Phone and tablet experience
+        - AI assistants and MCP
+        - Something else
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is this for you?
+      options:
+        - Nice to have
+        - It would make my day easier
+        - I can't use FocusToday without it

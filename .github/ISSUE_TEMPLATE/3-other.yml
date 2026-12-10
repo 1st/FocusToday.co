@@ -1,0 +1,11 @@
+name: 💬 Question or other feedback
+description: Questions, first impressions, praise, complaints. Anything that isn't a bug or an idea.
+labels: ["question"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What's on your mind?
+      description: Honest impressions are very welcome, good or bad.
+    validations:
+      required: true

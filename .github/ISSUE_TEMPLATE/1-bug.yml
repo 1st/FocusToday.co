@@ -1,0 +1,63 @@
+name: 🐞 Bug report
+description: Something is broken, looks wrong, or behaves unexpectedly.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! Please [search existing issues](https://github.com/1st/FocusToday.co/issues) first. If it's already reported, add a 👍 to it instead.
+
+        **Issues are public:** please hide personal data (task titles, emails) in screenshots.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A short, clear description of the problem.
+      placeholder: When I complete a task on the Plan tab, it comes back after a few seconds.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we see it ourselves? Leave this empty if you're not sure.
+      placeholder: |
+        1. Open the Plan tab
+        2. Swipe a task to complete it
+        3. Wait a few seconds
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: The task should stay on the Completed tab.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did it happen?
+      multiple: true
+      options:
+        - App on a computer (in a browser)
+        - App on a phone or tablet (in a browser)
+        - AI assistant over MCP (Claude, Codex, …)
+        - Website (homepage, pricing, blog)
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device, OS and browser
+      placeholder: iPhone 15, iOS 26, Safari / MacBook, macOS 26, Chrome 143
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag and drop images or short videos here. They help a lot.

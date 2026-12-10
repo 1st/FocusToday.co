@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/1st/FocusToday.co/security/advisories/new
+    about: Please report security issues privately, not in a public issue.
+  - name: 🌐 Open FocusToday
+    url: https://focustoday.co
+    about: Try the app, read the changelog and the blog.
