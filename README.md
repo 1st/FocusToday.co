@@ -8,10 +8,7 @@ and lets AI assistants like Claude or Codex work with your tasks over MCP.
 👉 **Try it at [focustoday.co](https://focustoday.co)**
 
 <a href="https://focustoday.co">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/desktop-focus-dark.webp">
-    <img src="media/desktop-focus-light.webp" alt="The FocusToday Focus tab: the active task with its checklist and running timer, and the tasks up next" width="720">
-  </picture>
+  <img src="media/homepage-light.png" alt="The FocusToday homepage in Safari, showing the app with its workspace selector open" width="720">
 </a>
 
 FocusToday is young and improves every week (see the [changelog](https://focustoday.co/changelog)).
