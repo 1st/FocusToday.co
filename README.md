@@ -35,6 +35,11 @@ This repository is where you tell us what works, what doesn't, and what you'd li
 - Add screenshots or a short recording: drag them straight into the issue.
 - Issues are public, so hide task titles, emails or anything personal in screenshots.
 
+## Prefer email?
+
+If you'd rather not use GitHub, or your feedback is private (for example, about your account),
+write to [support@focustoday.co](mailto:support@focustoday.co).
+
 ## Security issues
 
 Please don't report security vulnerabilities in a public issue. Use
