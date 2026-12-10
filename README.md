@@ -5,15 +5,19 @@
 what you've finished. It works in the browser on desktop and phone, keeps your changes offline,
 and lets AI assistants like Claude or Codex work with your tasks over MCP.
 
-👉 **Try it at [focustoday.co](https://focustoday.co)**
-
 <p align="center">
   <a href="https://focustoday.co">
     <img src="media/homepage-light.png" alt="The FocusToday homepage in Safari, showing the app with its workspace selector open" width="720">
   </a>
 </p>
 
-FocusToday is young and improves every week (see the [changelog](https://focustoday.co/changelog)).
+<p align="center">
+  <a href="https://focustoday.co"><b>Try FocusToday free</b></a> ·
+  <a href="https://focustoday.co/changelog">What's new</a> ·
+  <a href="https://focustoday.co/blog">Blog</a>
+</p>
+
+FocusToday is young and improves every week.
 This repository is where you tell us what works, what doesn't, and what you'd like next.
 
 ## How you can help
